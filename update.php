@@ -5,7 +5,7 @@ include 'create_database.php';
 
 
 
-$sql = "update stdData set Name='Nimesh Hero' where ID=1";
+$sql = "update stdData set Name='Sujan' where ID=1";
 if($conn->query($sql)){
     echo "Date update success: "."<br>";
 }else{
