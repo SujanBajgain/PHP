@@ -1,7 +1,7 @@
 <?php
 $servername = "localhost";
 $username = "root";
-$password = "nimesh123@??";
+$password = "sujan@??";
 $database = "dbCollage";
 
 // creating connection
